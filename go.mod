@@ -4,8 +4,8 @@ go 1.27.0
 
 require (
 	github.com/jackc/pgx/v5 v5.14.1
-	github.com/netcracker/qubership-core-lib-go-dbaas-base-client/v3 v3.9.2
-	github.com/netcracker/qubership-core-lib-go/v3 v3.16.2
+	github.com/netcracker/qubership-core-lib-go-dbaas-base-client/v3 v3.9.3
+	github.com/netcracker/qubership-core-lib-go/v3 v3.16.3
 	github.com/stretchr/testify v1.12.1
 	github.com/testcontainers/testcontainers-go v0.45.0
 	github.com/testcontainers/testcontainers-go/modules/postgres v0.45.0
